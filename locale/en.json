@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session delete",
+    "description": "Adds Delete session to a Session's action menu: archive the Session, then remove its log directory from disk.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Delete session">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#f3f5f7"/>
+  <path d="M23 20h18M18 25h28M21 25l2.4 22a3 3 0 0 0 3 2.7h11.2a3 3 0 0 0 3-2.7L43 25M27 32v11M37 32v11"
+        fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,5 @@
+# Register the Host half: one authenticated Web route carrying the delete
+# operation, plus the Client entry that renders the Session menu row.
+- insert:
+    - id: session-delete
+      name: 'dsh-session-delete'
